@@ -32,7 +32,7 @@
 			</div>
 			<div class="col-lg-4 col-md-6 col-sm-6 col-xs-6 col-6">
 				<c:if test="${tourist.name!=null}">
-					<div ><span style="color: white;">欢迎:${tourist.name}来到江西红色旅游网站</span></div>
+					<div ><span style="color: white;">欢迎:${tourist.name}来到新疆旅游网站</span></div>
 					</c:if>
 			</div>
 		</div>

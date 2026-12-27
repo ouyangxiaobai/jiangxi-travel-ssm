@@ -4,7 +4,7 @@
 <!-- saved from url=(0051)http://demo1.mycodes.net/denglu/HTML5_yonghudenglu/ -->
 <html lang="en">
 <head>
-<title>江西红色旅游网站-景点风光列表</title>
+<title>新疆旅游网站-景点风光列表</title>
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -147,7 +147,7 @@
                                     <img src="${pageContext.request.contextPath}/resources/home/images/sidebar-banner.png" alt="" class="img-fluid">
                                     <div class="sidebar-banner-overlay">
                                         <div class="overlay-content">
-                                            <h3>欢迎参观江西红色旅游网站</h3>
+                                            <h3>欢迎参观新疆旅游网站</h3>
                                             <div class="sidebar-banner-btn">
                                             </div>
                                         </div>

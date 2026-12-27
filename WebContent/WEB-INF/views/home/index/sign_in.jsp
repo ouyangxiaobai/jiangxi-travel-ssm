@@ -4,7 +4,7 @@
 <!-- saved from url=(0051)http://demo1.mycodes.net/denglu/HTML5_yonghudenglu/ -->
 <html lang="en">
 <head>
-<title>江西红色旅游网站-登录</title>
+<title>新疆旅游网站-登录</title>
 
     <!-- Required meta tags -->
     <meta charset="utf-8">

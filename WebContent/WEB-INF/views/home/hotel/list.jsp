@@ -5,7 +5,7 @@
 <!-- saved from url=(0051)http://demo1.mycodes.net/denglu/HTML5_yonghudenglu/ -->
 <html lang="en">
 <head>
-<title>江西红色旅游网站-酒店列表</title>
+<title>新疆旅游网站-酒店列表</title>
 <!-- Required meta tags -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -44,7 +44,7 @@
 			<div class="row">
 				<div class="col-lg-12 col-md-12 col-sm-12">
 					<div class="section-head pb-45">
-						<h5>欢迎参观江西红色旅游网站</h5>
+						<h5>欢迎参观新疆旅游网站</h5>
 						<h2>附近的酒店为你们提供</h2>
 					</div>
 				</div>

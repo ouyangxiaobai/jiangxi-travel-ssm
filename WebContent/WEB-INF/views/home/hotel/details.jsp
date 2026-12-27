@@ -6,7 +6,7 @@
  <%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt" %>  
 
 <head>
-<title>江西红色旅游网站-酒店详情</title>
+<title>新疆旅游网站-酒店详情</title>
 <!-- Required meta tags -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">

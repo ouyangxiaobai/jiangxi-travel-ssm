@@ -11,10 +11,10 @@
 	<%--<c:if test="${ylrc_auth == null || ylrc_auth lt 1 }">--%>
 	<%--<div style="border:1px dashed red;border-radisu:5px;padding:0px 5px;" id="show-copyright">--%>
 		<%--<p>--%>
-			<%--<h1 style="color:red;border-bottom: 1px solid #95B8E7;padding-bottom:15px;">【江西红色旅游】官网：<a href="#" target="_blank">#</a></h1>--%>
+			<%--<h1 style="color:red;border-bottom: 1px solid #95B8E7;padding-bottom:15px;">【新疆旅游】官网：<a href="#" target="_blank">#</a></h1>--%>
 		<%--</p>--%>
 		<%--<p>--%>
-			<%--<h1 style="color:red;border-bottom: 1px solid #95B8E7;padding-bottom:15px;">本系统由【江西红色旅游】发布！</h1>--%>
+			<%--<h1 style="color:red;border-bottom: 1px solid #95B8E7;padding-bottom:15px;">本系统由【新疆旅游】发布！</h1>--%>
 		<%--</p>--%>
 		<%--<p>--%>
 			<%--<a href="javascript:void(0)" id="order-auth-btn" onClick="checkOrder()" class="easyui-linkbutton" data-options="iconCls:'icon-remove'">点我去除广告</a>--%>
@@ -23,7 +23,7 @@
 	<%--</c:if>--%>
 	<p style="font-size: 50px; line-height: 60px; height: 60px;">${admin.username}</p>
 	<p style="font-size: 25px; line-height: 30px; height: 30px;">欢迎使用ssm框架管理系统</p>
-  	<p>开发人员：【江西红色旅游】${ylrc_auth}</p>
+  	<p>开发人员：【新疆旅游】${ylrc_auth}</p>
   	<p>开发周期：2023/04/12 --- 2023/04/22（共计10天）</p>
   	<hr />
   	<h2>系统环境</h2>

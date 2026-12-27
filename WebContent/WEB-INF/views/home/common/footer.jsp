@@ -10,7 +10,7 @@
 						<img src="../../resources/home/images/logo.png" alt=""
 							class="img-fluid">
 					</div>
-					<p>欢迎游客来参观我们江西红色旅游网站！</p>
+					<p>欢迎游客来参观我们新疆旅游网站！</p>
 					<div class="footer-social-icons">
 						
 						
@@ -61,7 +61,7 @@
 			<div class="col-lg-12">
 				<div class="copyrigth-area">
 					<p>
-						Copyright 2023 <a href="#">江西红色旅游网站</a> | Design By <a href="#">江西红色旅游网站</a>
+						Copyright 2023 <a href="#">新疆旅游网站</a> | Design By <a href="#">新疆旅游网站</a>
 					</p>
 				</div>
 			</div>

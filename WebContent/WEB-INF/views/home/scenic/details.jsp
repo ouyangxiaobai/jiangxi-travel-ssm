@@ -6,7 +6,7 @@
  <%@ taglib prefix="fmt" uri="http://java.sun.com/jsp/jstl/fmt" %>  
 
 <head>
-<title>江西红色旅游网站-景点风光详情</title>
+<title>新疆旅游网站-景点风光详情</title>
 <!-- Required meta tags -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -364,7 +364,7 @@ padding-left:50px;
 										alt="" class="img-fluid">
 									<div class="sidebar-banner-overlay">
 										<div class="overlay-content">
-											<h3>欢迎参观江西红色旅游网站</h3>
+											<h3>欢迎参观新疆旅游网站</h3>
 											<div class="sidebar-banner-btn"></div>
 										</div>
 									</div>

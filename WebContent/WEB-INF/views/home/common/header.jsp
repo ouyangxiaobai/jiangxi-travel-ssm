@@ -4,7 +4,7 @@
 <html>
 <head>
 <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
-<meta name="copyright" content="All Rights Reserved, Copyright (C) 2023, 江西红色旅游网站宣传, Ltd." />
+<meta name="copyright" content="All Rights Reserved, Copyright (C) 2023, 新疆旅游网站宣传, Ltd." />
 <title></title>
   <!-- favicon -->
     <link rel="shortcut icon" type="image/png" href="assets/images/favicon.png">
